@@ -1,0 +1,16 @@
+.foot{position:relative;overflow:hidden;color:#d6c9f5;padding-bottom:28px}
+.scene{position:relative;min-height:clamp(380px,34vw,540px);overflow:hidden;display:grid;align-items:center;padding-block:clamp(56px,6vw,96px)}
+.scene::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 70%,var(--night)),linear-gradient(90deg,#190a35d9,#190a3500 75%)}
+.scene>img{position:absolute;inset:-8% 0 0;width:100%;height:116%;object-fit:cover;object-position:50% 82%;transform:translateY(calc((1 - var(--p,1))*-10%)) scale(calc(1.1 - var(--p,1)*.1))}
+.close{position:relative;z-index:1;color:var(--cream);display:grid;gap:clamp(24px,2.6vw,40px)}.close p{max-width:17em;font-size:clamp(1.8rem,3.7vw,3.5rem)}:root:not(:lang(en)) .close p{font-size:clamp(1.4rem,2.8vw,2.6rem);line-height:1.4}
+
+.top{display:grid;grid-template-columns:1.6fr 1.15fr 1fr 1fr;gap:40px clamp(24px,4vw,72px);padding-block:clamp(40px,4.4vw,72px)}
+.brand{display:grid;gap:18px;align-content:start;justify-items:start}.brand img{width:230px;height:auto}.brand p{max-width:28ch}
+.brand address{display:grid;gap:4px;font-style:normal}.brand address a{display:inline-flex;align-items:center;gap:12px;min-height:40px;color:var(--cream);font-weight:600;text-decoration:none;overflow-wrap:anywhere}.brand svg{flex:none;color:var(--lime)}
+.top h2{font-size:var(--t3);font-weight:680;line-height:1.5;letter-spacing:0;color:var(--cream);padding-bottom:12px;margin-bottom:10px;border-bottom:1px solid #573a86}
+.top li a{display:inline-flex;align-items:center;min-height:40px;color:#d6c9f5;text-decoration:none;transition:color .2s}.top :is(li,address) a:hover{color:var(--lime);text-decoration:underline;text-underline-offset:5px}
+.urgent{padding:18px 24px;border-left:3px solid var(--lime);background:#2d1457;max-width:none}.urgent a{color:var(--cream);font-weight:700;text-underline-offset:4px}
+.base{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;margin-top:28px;padding-top:22px;border-top:1px solid #573a86;font-size:.94rem}.base ul{display:flex;flex-wrap:wrap;gap:6px 28px}
+@media(max-width:1000px){.top{grid-template-columns:repeat(3,minmax(0,1fr))}.brand{grid-column:1/-1}}
+@media(max-width:640px){.top{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}.top li a,.brand address a{min-height:44px}.base{display:grid}}
+@media(max-width:480px){.top:not(:lang(en)){grid-template-columns:minmax(0,1fr)}}

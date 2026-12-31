@@ -1,0 +1,15 @@
+.dawn{height:290vh}.stage{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden;color:var(--cream);background:var(--night)}
+.dawnStill .stage{position:relative}
+.stage::after{content:'';position:absolute;inset:0;background:linear-gradient(95deg,#190a3580,transparent 55%);opacity:calc(1 - var(--x,0));pointer-events:none;display:none}
+.lensTitle{max-width:10em}
+.copy{position:absolute;inset:0;margin:auto;display:grid;align-content:start;justify-items:start;gap:clamp(18px,2vw,30px);padding-top:calc(var(--nav) + 7vh)}
+.copy h1{max-width:10.5em;text-shadow:0 2px 40px #190a3566}.copy>p{max-width:42ch;text-wrap:pretty}
+.second{color:var(--plum);pointer-events:none;gap:12px}
+.figure{font-size:var(--num);font-weight:720;line-height:.8;letter-spacing:-.06em;font-size:clamp(8rem,min(21vw,36vh),24rem);margin-left:-.04em}.figureText{max-width:22em;margin-top:18px}
+.modelTitle{grid-column:1/8}.modelText{grid-column:8/-1;max-width:62ch;display:grid;gap:14px;align-content:end;justify-items:start}
+.founder{overflow:clip}.founderIn{align-items:center}
+.portrait{grid-column:1/6;padding-block:clamp(48px,6vw,96px)}
+.quote{grid-column:7/-1;padding-block:var(--section);display:grid;gap:28px;justify-items:start}.quote blockquote{margin:0}.quote :global(.t1){font-size:clamp(1.9rem,3.7vw,3.5rem);line-height:1.08}.quote figcaption{color:var(--lilac)}.quote b{color:var(--cream)}
+:is(:lang(te),:lang(kn),:lang(ta),:lang(hi)) .quote :global(.t1){font-size:var(--t2);line-height:1.6}
+@media(max-width:820px){.copy{gap:18px;padding-top:calc(var(--nav) + 28px)}.stage{min-height:640px}.quote{padding-block:56px 72px}.portrait{padding-block:56px 0}}
+.field{overflow:clip}

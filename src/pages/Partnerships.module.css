@@ -1,0 +1,7 @@
+.hero{position:relative;isolation:isolate;min-height:100vh;min-height:100svh;display:grid;align-items:end;overflow:hidden;padding-block:calc(var(--nav) + 60px) clamp(40px,5vw,80px)}.heroPic{position:absolute!important;inset:0;z-index:-1}
+.pane{width:min(100%,820px);display:grid;gap:20px;justify-items:start;padding:clamp(26px,3.6vw,60px);background:linear-gradient(150deg,#2d1457d9,#2d1457a6)}.pane>*{position:relative}.pane>p{max-width:46ch}
+.models{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.1vw,18px)}.models li{min-height:clamp(230px,20vw,310px);grid-template-rows:auto 1fr auto;background:var(--mist)}.models li:nth-child(4n+1){background:var(--violet);color:var(--cream)}.models li:nth-child(4n){background:var(--plum);color:var(--cream)}.models li:nth-child(4n+2){background:var(--lilac)}.models p{max-width:44ch}.models a{justify-self:start}
+.pin>*{position:sticky;top:calc(var(--nav) + 14px)}.full{width:100%}.sub{margin-bottom:18px;color:var(--lilac)}
+.deed{padding:clamp(24px,3vw,48px);background:var(--cream);color:var(--plum);border-radius:var(--leaf);box-shadow:0 50px 90px -40px #000}.deed dl{margin:16px 0 14px}.deed dl>div{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:2px solid var(--line)}.deed dt{color:var(--muted)}.deed dd{font-weight:660;overflow-wrap:anywhere}
+@media(max-width:820px){.models{grid-template-columns:1fr}.models li{min-height:0}.pin>*{position:static}}
+@media(max-width:480px){.deed dl>div{grid-template-columns:minmax(0,1fr)}}

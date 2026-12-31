@@ -1,0 +1,49 @@
+/* 1. statement */
+.say .wrap{display:grid;justify-items:center;gap:clamp(22px,2.4vw,36px);text-align:center}.say h2{max-width:15em}
+/* 2. programs */
+.progs{position:relative;height:320vh;background:var(--plum);color:var(--cream)}.progsIn{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.progsGrid{height:100%;display:grid;grid-template:auto minmax(0,1fr)/minmax(0,5fr) minmax(0,7fr);gap:24px clamp(32px,5vw,80px);padding-block:calc(var(--nav) + 40px) 48px}.progsGrid h2{color:var(--lilac)}.progsGrid .lead{color:#e0d5fa}
+.progsGrid ul{grid-row:2;display:grid;align-items:end}.progsGrid li{grid-area:1/1;display:grid;gap:14px;justify-items:start;opacity:0;visibility:hidden;transform:translateY(24px);transition:opacity .35s,transform .7s var(--ease),visibility 0s .35s}.progsGrid li[data-on=true]{opacity:1;visibility:visible;transform:none;transition-delay:.2s,.2s,0s}.progsGrid li .btn{margin-top:14px}
+.progsName{font-size:clamp(2.4rem,5.4vw,5.6rem);line-height:1;letter-spacing:-.04em;font-weight:700}:root:not(:lang(en)) .progsName{font-size:clamp(1.9rem,3.8vw,3.8rem);line-height:1.3;letter-spacing:0}
+.progsPics{grid-area:1/2/3/3;position:relative;border-radius:var(--leaf);overflow:hidden}.progsPics div{position:absolute;inset:0;overflow:hidden;clip-path:inset(100% 0 0);transition:clip-path 1s var(--ease)}.progsPics div[data-on=true]{clip-path:inset(0)}
+.progsPics img{width:100%;height:100%;object-fit:cover;scale:1.12;transition:scale 1.6s var(--ease)}.progsPics div[data-on=true] img{scale:1}
+.progsStill,.progsStill .progsIn{height:auto}.progsStill .progsIn{position:static}.progsStill .progsGrid{display:block;height:auto}.progsStill ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px;margin-top:36px;align-items:start}.progsStill li{grid-area:auto}.progsStill li img{width:100%;aspect-ratio:4/3;object-fit:cover}.progsStill .progsName{font-size:var(--t1)}
+/* 3. endless zoom */
+.deepHead{background:var(--night);color:var(--cream);padding-block:var(--section) clamp(48px,6vw,90px)}.deep{position:relative;background:var(--night)}
+.deepIn{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:var(--cream)}
+.deepPic{position:absolute;inset:0;overflow:hidden;border-radius:0 17vw 0 17vw;box-shadow:0 0 0 1.2vw var(--cream);will-change:transform}.deepPic:first-child{border-radius:0;box-shadow:none}.deepPic img{width:100%;height:100%;object-fit:cover}
+.deepShade{position:absolute;inset:0;z-index:20;background:linear-gradient(0deg,#190a35f2 4%,#2d145780 34%,#2d145700 62%);pointer-events:none}
+.deepText{position:absolute;inset:auto 0 0;z-index:21;padding-bottom:clamp(40px,6vw,88px)}.deepText ol{display:grid}.deepText li{grid-area:1/1;align-self:end;display:grid;gap:10px}
+.deepStill{background:var(--night);color:var(--cream);padding-block:var(--section)}.deepStill ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--gap);margin-top:48px}.deepStill img{aspect-ratio:4/3;object-fit:cover;border-radius:var(--leaf-sm);margin-bottom:14px}
+/* 4. blinds */
+.blinds{width:100%;aspect-ratio:4/5;perspective:1500px}.blindsIn{display:flex;height:100%;transform-style:preserve-3d}
+.slat{position:relative;flex:1;transform-style:preserve-3d;transform:rotateY(calc(clamp(0,var(--p,1)*2.3 - .25 - var(--i)*.075,1)*180deg))}
+.slat span{position:absolute;inset:0 -.5px;overflow:hidden;backface-visibility:hidden;background:radial-gradient(circle at 50% 40%,var(--iris),var(--violet))}.slat span:last-child{transform:rotateY(180deg);background:var(--violet)}
+.slat img{position:absolute;top:0;left:calc(var(--i)*-100%);width:calc(var(--n)*100%);max-width:none;height:100%;object-fit:cover}
+/* 5. tumbling blocks */
+.cubes dl{--s:min(31%,430px);display:flex;flex-wrap:wrap;justify-content:center;gap:0 6px}.cubes dl>div{position:relative;width:var(--s);aspect-ratio:.8660254;margin-bottom:-6.6%;display:flex;flex-direction:column-reverse;align-items:center;justify-content:flex-start;text-align:center;color:var(--cream);transform:translateY(calc((1 - clamp(0,var(--p,1)*2.4 - var(--i)*.16,1))*140px))}
+.cube{position:absolute;inset:0;transition:rotate 1.1s var(--ease);rotate:calc((1 - clamp(0,var(--p,1)*2.4 - var(--i)*.16,1))*-180deg)}.cube i{position:absolute;inset:0;transition:background .8s}
+.cube i:nth-child(1){clip-path:polygon(50% 0,100% 25%,50% 50%,0 25%);background:linear-gradient(120deg,#e6dcff,var(--lilac))}.cube i:nth-child(2){clip-path:polygon(0 25%,50.2% 50%,50.2% 100%,0 75%);background:linear-gradient(160deg,#6a34d4,var(--violet))}.cube i:nth-child(3){clip-path:polygon(100% 25%,49.8% 50%,49.8% 100%,100% 75%);background:linear-gradient(200deg,#3a1a72,var(--plum))}
+.cubes dl>div:nth-child(1) i:nth-child(1){background:var(--lime)}
+@media(hover:hover){.cubes dl>div:hover .cube{rotate:180deg}.cubes dl>div:hover i:nth-child(1){background:var(--violet)}.cubes dl>div:hover i:nth-child(2){background:#4b22a0}.cubes dl>div:hover i:nth-child(3){background:var(--night)}}
+.cubes dt,.cubes dd{position:relative;pointer-events:none}.cubes dd{font-size:clamp(1.5rem,4.1vw,3.9rem);font-weight:720;letter-spacing:-.05em;line-height:1;white-space:nowrap}.cubes dt{max-width:11em;font-weight:620;line-height:1.25;margin:8px 0 25%;min-height:2.5em}
+/* 6. doors */
+.doors3 ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4.4vw,68px)}
+.door{--o:clamp(0,var(--p,1)*2.6 - .5 - var(--i)*.3,1)}.doors3 a{position:relative;display:block;height:clamp(460px,42vw,660px);perspective:2400px;color:var(--cream);text-decoration:none;background:var(--night)}
+.doors3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0);filter:brightness(calc(.35 + var(--o)*.65));transition:filter .6s}.doors3 a::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#190a35f5 6%,#2d1457a6 38%,#2d145700 72%);pointer-events:none}
+.leafDoor{position:absolute;z-index:2;top:0;bottom:0;width:50%;transform-style:preserve-3d;transition:transform .9s var(--ease);background:conic-gradient(from 30deg at 62% 38%,#7a45e6,#5f2bc4 60deg,#43207f 130deg,#2d1457 200deg,#4f25a8 270deg,#8f6bea 330deg,#7a45e6);box-shadow:inset 0 0 0 2px #cdbcff55}
+.leafDoor:nth-of-type(1){left:0;transform-origin:0 50%;transform:rotateY(calc(var(--o)*-94deg))}.leafDoor:nth-of-type(2){right:0;transform-origin:100% 50%;transform:rotateY(calc(var(--o)*94deg));background:conic-gradient(from 210deg at 38% 62%,#43207f,#2d1457 70deg,#5f2bc4 140deg,#8f6bea 200deg,#4f25a8 280deg,#43207f)}
+.doors3 a:hover .leafDoor:nth-of-type(1){transform:rotateY(-101deg)}.doors3 a:hover .leafDoor:nth-of-type(2){transform:rotateY(101deg)}.doors3 a:hover img{filter:brightness(1.12)}
+.doorText{position:absolute;z-index:3;inset:auto 0 0;display:grid;gap:10px;padding:clamp(22px,2.2vw,36px);padding-right:70px;transform:translateY(calc((1 - var(--o))*30px));opacity:clamp(0,var(--o)*2 - .6,1)}.doorText svg{position:absolute;right:22px;bottom:28px;color:var(--lime)}
+.doorText .t1{font-size:clamp(1.9rem,3.3vw,3.4rem)}:root:not(:lang(en)) .doorText .t1{font-size:clamp(1.4rem,2vw,2rem)}
+/* 13. book: the new way opens out of the old */
+.book tr{--k:clamp(0,var(--p,1)*3 - var(--i)*.35 - .2,1)}.book td:last-child{transform:perspective(1600px) rotateY(calc((1 - var(--k))*-172deg));transform-origin:0 50%}
+@media(max-width:820px){
+.progsGrid{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);gap:16px;padding-block:calc(var(--nav) + 20px) 28px}.progsPics{grid-area:2/1}.progsGrid ul{grid-row:3}.progsStill .progsGrid{padding-block:var(--section)}
+.deepPic{border-radius:0 26vw 0 26vw}.blinds{aspect-ratio:1}
+.cubes dl{--s:min(48%,300px)}.cubes dl>div{margin-bottom:8px}.cubes dd{font-size:clamp(1.35rem,6.4vw,3rem)}.cubes dt{font-size:1rem;margin-bottom:20%}
+.doors3 ul{grid-template-columns:1fr}.doors3 a{height:440px}.door{--o:clamp(0,var(--p,1)*2.6 - .3,1)}
+.doors3{overflow-x:clip;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter)}
+/* longer scripts: the number stays on the cube, the label goes under it */
+:root:not(:lang(en)) .cubes dl>div{aspect-ratio:auto;display:grid;align-content:start;margin-bottom:26px;color:inherit}:root:not(:lang(en)) .cube{position:relative;inset:auto;width:100%;aspect-ratio:.8660254}:root:not(:lang(en)) .cubes dd{order:1;margin-top:-55%;color:var(--cream)}:root:not(:lang(en)) .cubes dt{order:2;margin:24% auto 0;min-height:0}}
+@media(prefers-reduced-motion:reduce){}
